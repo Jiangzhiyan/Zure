@@ -16,6 +16,10 @@
 ## 简介
 Zure是一套专为[Quantumult X](https://github.com/crossutility/Quantumult-X/)内策略组而精心设计的图标组。在这里你可以订阅、下载并更新它们。<br>
 
+## 在这份副本中查找图标
+
+从 [IconSet](IconSet) 按文件名查找策略图标。[Personal](Personal) 和 [Other](Other) 收录额外素材。在 GitHub 打开目标图片后，可用图片的原始文件地址配置 `img-url`。下文保留了上游当时的使用示例，图片名称和大小写以所选目录中的实际文件为准。上游历史见 [limbopro/Zure](https://github.com/limbopro/Zure)。
+
 ## 使用说明
 ### 方式一：远程图标(推荐：跨设备同步策略组图标，及时获取图标更新)<br>
 该操作以Quantumult X v1.0.0-build103为例<br>
